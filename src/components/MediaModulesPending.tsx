@@ -16,12 +16,6 @@ export function ProjectPoster() {
   );
 }
 
-const PendingBadge = () => (
-  <span className="border border-[#8B191F]/70 bg-[#421115]/40 px-2 py-1 font-mono text-[10px] font-bold tracking-wider text-[#BDC6CE]">
-    MATERIAL PENDIENTE
-  </span>
-);
-
 export function MediaModulesPending() {
   return (
     <>
@@ -90,6 +84,32 @@ export function MediaModulesPending() {
         </div>
       </section>
 
+      <section aria-labelledby="segunda-experiencia" className="border-t border-[#3D4750] bg-[#161B20] px-4 py-16 sm:px-6">
+        <div className="mx-auto max-w-4xl">
+          <h3 id="segunda-experiencia" className="font-display text-2xl text-[#BDC6CE] sm:text-3xl">Segunda experiencia interactiva</h3>
+          <div className="mx-auto mt-8 grid max-w-3xl items-start gap-5 sm:grid-cols-2">
+            {[
+              'Detalle de la tela y las notas',
+              'Monitor de la instalación',
+              'Participación junto al montaje',
+              'Participantes escribiendo sus notas',
+              'Vista de la instalación con el público',
+              'Notas de los participantes',
+            ].map((caption, index) => {
+              const src = `${import.meta.env.BASE_URL}segunda-experiencia/foto-${index + 1}.png`;
+              return (
+                <figure key={src} className="overflow-hidden border border-[#3D4750] bg-[#1C2228]">
+                  <a href={src} target="_blank" rel="noopener noreferrer">
+                    <img src={src} alt={caption} loading="lazy" className="aspect-[4/3] w-full object-contain" />
+                  </a>
+                  <figcaption className="px-4 py-3 text-sm text-[#BDC6CE]">{caption}</figcaption>
+                </figure>
+              );
+            })}
+          </div>
+        </div>
+      </section>
+
       <section id="podcast" className="bg-[#161B20] px-4 py-16 sm:px-6">
         <div className="mx-auto max-w-6xl">
           <div className="mb-8 flex flex-wrap items-end justify-between gap-4">
@@ -98,7 +118,6 @@ export function MediaModulesPending() {
               <h2 className="mt-2 font-display text-4xl tracking-wide text-[#DFE4EA] sm:text-5xl">Empatía en erosión</h2>
               <p className="mt-3 max-w-2xl text-base leading-relaxed text-[#BDC6CE]">Entrevista con Esteban Morales sobre violencia y cultura digital.</p>
             </div>
-            <PendingBadge />
           </div>
 
           <div className="grid gap-5 sm:grid-cols-[12.5rem_minmax(0,1fr)]">
