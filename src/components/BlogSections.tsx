@@ -42,7 +42,7 @@ export function BlogSections({ onRedactionClick, onFeedInteraction }: BlogSectio
       <article id="desensibilizacion" className="max-w-4xl mx-auto px-4 sm:px-6 scroll-mt-20">
         <div className="border-b border-[#3D4750] pb-4 mb-8">
           <div className="flex items-center justify-between text-xs font-mono text-[#7D878F] mb-2">
-            <span className="text-[#ff858a] font-bold text-base sm:text-lg">CAPÍTULO 01 // DEFINICIÓN & MECANISMO</span>
+            <span className="text-[#ff858a] font-['Bebas_Neue'] text-xl tracking-wide sm:text-2xl">CAPÍTULO 01 // DEFINICIÓN & MECANISMO</span>
             <span>LECTURA: 2 MIN</span>
           </div>
           <p className="font-sans text-sm text-[#BDC6CE] mt-3 max-w-2xl leading-relaxed">
@@ -100,7 +100,7 @@ export function BlogSections({ onRedactionClick, onFeedInteraction }: BlogSectio
       <article id="repeticion" className="max-w-4xl mx-auto px-4 sm:px-6 scroll-mt-20">
         <div className="border-b border-[#3D4750] pb-4 mb-8">
           <div className="flex items-center justify-between text-xs font-mono text-[#7D878F] mb-2">
-            <span className="text-[#ff858a] font-bold text-base sm:text-lg">CAPÍTULO 02 // HABITUACIÓN & RENDIMIENTO DECRECIENTE</span>
+            <span className="text-[#ff858a] font-['Bebas_Neue'] text-xl tracking-wide sm:text-2xl">CAPÍTULO 02 // HABITUACIÓN & RENDIMIENTO DECRECIENTE</span>
             <span>LECTURA: 2 MIN</span>
           </div>
           <p className="font-sans text-sm text-[#BDC6CE] mt-3 max-w-2xl leading-relaxed">
@@ -147,7 +147,7 @@ export function BlogSections({ onRedactionClick, onFeedInteraction }: BlogSectio
       <article id="violencia" className="max-w-4xl mx-auto px-4 sm:px-6 scroll-mt-20">
         <div className="border-b border-[#3D4750] pb-4 mb-8">
           <div className="flex items-center justify-between text-xs font-mono text-[#7D878F] mb-2">
-            <span className="text-[#ff858a] font-bold text-base sm:text-lg">CAPÍTULO 03 // MERCANTILIZACIÓN & ALGORITMO</span>
+            <span className="text-[#ff858a] font-['Bebas_Neue'] text-xl tracking-wide sm:text-2xl">CAPÍTULO 03 // MERCANTILIZACIÓN & ALGORITMO</span>
             <span>LECTURA: 2 MIN</span>
           </div>
           <p className="font-sans text-sm text-[#BDC6CE] mt-3 max-w-2xl leading-relaxed">
@@ -197,7 +197,7 @@ export function BlogSections({ onRedactionClick, onFeedInteraction }: BlogSectio
       <article id="mirar" className="max-w-4xl mx-auto px-4 sm:px-6 scroll-mt-20">
         <div className="border-b border-[#3D4750] pb-4 mb-8">
           <div className="flex items-center justify-between text-xs font-mono text-[#7D878F] mb-2">
-            <span className="text-[#ff858a] font-bold text-base sm:text-lg">CAPÍTULO 04 // ÉTICA DE LA MIRADA</span>
+            <span className="text-[#ff858a] font-['Bebas_Neue'] text-xl tracking-wide sm:text-2xl">CAPÍTULO 04 // ÉTICA DE LA MIRADA</span>
             <span>LECTURA: 2 MIN</span>
           </div>
           <p className="font-sans text-sm text-[#BDC6CE] mt-3 max-w-2xl leading-relaxed">
@@ -247,7 +247,7 @@ export function BlogSections({ onRedactionClick, onFeedInteraction }: BlogSectio
       <section id="feed" className="max-w-4xl mx-auto px-4 sm:px-6 scroll-mt-20">
         <div className="border-b border-[#3D4750] pb-4 mb-8 text-center sm:text-left">
           <div className="flex items-center justify-between text-xs font-mono text-[#7D878F] mb-2">
-            <span className="text-[#ff858a] font-bold text-base sm:text-lg">CAPÍTULO 05 // EL DISPOSITIVO EN ACCIÓN</span>
+            <span className="text-[#ff858a] font-['Bebas_Neue'] text-xl tracking-wide sm:text-2xl">CAPÍTULO 05 // EL DISPOSITIVO EN ACCIÓN</span>
             <span>INTERACCIÓN CONTINUA</span>
           </div>
           <p className="font-sans text-sm text-[#BDC6CE] mt-3 max-w-2xl leading-relaxed">

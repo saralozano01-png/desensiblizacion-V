@@ -29,7 +29,7 @@ export function MediaModulesPending() {
         <div className="mx-auto max-w-6xl">
           <div className="mb-8 flex flex-wrap items-end justify-between gap-4">
             <div>
-              <p className="font-mono font-bold tracking-[0.16em] text-[#ff858a] text-base sm:text-lg">MÓDULO MULTIMEDIAL</p>
+              <p className="text-[#ff858a] font-['Bebas_Neue'] text-xl tracking-wide sm:text-2xl">MÓDULO MULTIMEDIAL</p>
               <h2 className="mt-2 font-display text-4xl tracking-wide text-[#DFE4EA] sm:text-5xl">ARCHIVO DEL BLOG</h2>
             </div>
           </div>
@@ -95,7 +95,7 @@ export function MediaModulesPending() {
         <div className="mx-auto max-w-6xl">
           <div className="mb-8 flex flex-wrap items-end justify-between gap-4">
             <div>
-              <p className="font-mono font-bold tracking-[0.16em] text-[#ff858a] text-base sm:text-lg">APARTADO INDIVIDUAL</p>
+              <p className="text-[#ff858a] font-['Bebas_Neue'] text-xl tracking-wide sm:text-2xl">APARTADO INDIVIDUAL</p>
               <h2 className="mt-2 font-display text-4xl tracking-wide text-[#DFE4EA] sm:text-5xl">PODCAST</h2>
               <p className="mt-3 max-w-2xl text-base leading-relaxed text-[#BDC6CE]">Entrevista con Esteban Morales sobre violencia y cultura digital.</p>
             </div>
