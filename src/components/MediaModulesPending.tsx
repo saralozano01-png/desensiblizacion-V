@@ -16,9 +16,12 @@ export function MediaModulesPending() {
               <img src={`${import.meta.env.BASE_URL}logo-del-proyecto.png`} alt="Logo del proyecto: un ojo enmarcado por una mira roja" width={1000} height={1000} loading="lazy" className="mx-auto block h-auto w-full max-w-[28rem] object-contain" />
               <figcaption className="mt-3 text-center text-sm text-[#BDC6CE]">Logo del proyecto</figcaption>
             </figure>
-            <section aria-labelledby="poster-heading" className="mx-auto grid aspect-square w-full max-w-[28rem] place-items-center border border-dashed border-[#3D4750] p-4 text-center">
-              <h3 id="poster-heading" className="font-display text-3xl text-[#DFE4EA]">PÓSTER DEL MÓDULO</h3>
-            </section>
+            <figure className="mx-auto w-full max-w-[28rem] p-3">
+              <a href={`${import.meta.env.BASE_URL}poster-del-blog.png`} target="_blank" rel="noopener noreferrer" className="block" aria-label="Abrir el póster en tamaño original">
+                <img src={`${import.meta.env.BASE_URL}poster-del-blog.png`} alt="Póster Sin respuesta: la violencia como espectáculo cotidiano" width={5184} height={7291} loading="lazy" className="block h-auto w-full" />
+              </a>
+              <figcaption className="mt-3 text-center text-sm text-[#BDC6CE]">Póster del módulo</figcaption>
+            </figure>
           </div>
 
         </div>
