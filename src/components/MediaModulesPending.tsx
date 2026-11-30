@@ -3,7 +3,7 @@ import { Headphones, Link2, Mic } from 'lucide-react';
 export function MediaModulesPending() {
   return (
     <>
-      <section id="multimedia" className="border-y border-[#3D4750] bg-[#1C2228] px-4 py-16 sm:px-6">
+      <section id="multimedia" className="scroll-mt-32 border-y border-[#3D4750] bg-[#1C2228] px-4 py-16 sm:px-6">
         <div className="mx-auto max-w-6xl">
           <div className="mb-8 flex flex-wrap items-end justify-between gap-4">
             <div>
@@ -27,7 +27,7 @@ export function MediaModulesPending() {
         </div>
       </section>
 
-      <section aria-labelledby="primera-experiencia" className="border-y border-[#3D4750] bg-[#161B20] px-4 py-16 sm:px-6">
+      <section id="informes-multimediales" aria-labelledby="primera-experiencia" className="scroll-mt-32 border-y border-[#3D4750] bg-[#161B20] px-4 py-16 sm:px-6">
         <div className="mx-auto max-w-4xl">
           <h2 id="primera-experiencia" className="font-display text-4xl text-[#DFE4EA]">Informes del módulo multimedial</h2>
           <h3 className="mt-3 font-display text-2xl text-[#BDC6CE] sm:text-3xl">Fábrica abandonada de robots</h3>
@@ -90,7 +90,7 @@ export function MediaModulesPending() {
         </div>
       </section>
 
-      <section id="podcast" className="bg-[#161B20] px-4 py-16 sm:px-6">
+      <section id="podcast" className="scroll-mt-32 bg-[#161B20] px-4 py-16 sm:px-6">
         <div className="mx-auto max-w-6xl">
           <div className="mb-8 flex flex-wrap items-end justify-between gap-4">
             <div>

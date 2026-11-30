@@ -46,7 +46,7 @@ export default function App() {
       }
 
       // Check current section
-      const sections = ['inicio', 'introduccion', 'desarrollo', 'multimedia', 'podcast', 'feed', 'referentes-artisticos', 'referentes-teoricos', 'bibliografia', 'reflexion'];
+      const sections = ['inicio', 'introduccion', 'desarrollo', 'feed', 'referentes-artisticos', 'multimedia', 'informes-multimediales', 'podcast', 'referentes-teoricos', 'bibliografia', 'reflexion'];
       let visibleSection: string | undefined;
       let latestTop = -Infinity;
       for (const sectionId of sections) {
