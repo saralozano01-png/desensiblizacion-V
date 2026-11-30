@@ -30,8 +30,7 @@ export function MediaModulesPending() {
           <div className="mb-8 flex flex-wrap items-end justify-between gap-4">
             <div>
               <p className="font-mono text-xs font-bold tracking-[0.16em] text-[#8B191F]">MÓDULO MULTIMEDIAL</p>
-              <h2 className="mt-2 font-display text-4xl tracking-wide text-[#DFE4EA] sm:text-5xl">ARCHIVO DEL PROYECTO</h2>
-              <p className="mt-3 max-w-2xl text-base leading-relaxed text-[#BDC6CE]">Material visual e informe breve de la experiencia interactiva EX-07.</p>
+              <h2 className="mt-2 font-display text-4xl tracking-wide text-[#DFE4EA] sm:text-5xl">ARCHIVO DEL BLOG</h2>
             </div>
           </div>
 
@@ -46,23 +45,13 @@ export function MediaModulesPending() {
             </figure>
           </div>
 
-          <article className="mt-5 border border-[#3D4750] bg-[#161B20] p-6 sm:p-8">
-            <div className="flex items-center gap-3"><FileText className="h-6 w-6 text-[#8B191F]" /><h3 className="font-display text-2xl tracking-wide text-[#DFE4EA]">INFORME BREVE DEL MÓDULO</h3></div>
-            <div className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-              {moduleReport.map(([item, description]) => (
-                <div key={item} className="border border-[#3D4750] bg-[#20262D] p-4">
-                  <p className="font-mono text-xs font-bold uppercase tracking-wider text-[#DFE4EA]">{item}</p>
-                  <p className="mt-2 text-sm leading-relaxed text-[#BDC6CE]">{description}</p>
-                </div>
-              ))}
-            </div>
-          </article>
         </div>
       </section>
 
       <section aria-labelledby="primera-experiencia" className="border-y border-[#3D4750] bg-[#161B20] px-4 py-16 sm:px-6">
         <div className="mx-auto max-w-6xl">
-          <h2 id="primera-experiencia" className="font-display text-4xl text-[#DFE4EA]">Primera experiencia multimedial</h2>
+          <h2 id="primera-experiencia" className="font-display text-4xl text-[#DFE4EA]">Experiencias de los módulos multimediales</h2>
+          <h3 className="mt-3 font-display text-2xl text-[#BDC6CE] sm:text-3xl">Primera experiencia</h3>
           <div className="mt-8 grid items-start gap-5 sm:grid-cols-2">
             {['Participantes frente a EX-07', 'Interacción con el panel del ISA', 'Vista del montaje', 'Recorrido por el blog en la instalación', 'Foto grupal al completar la experiencia'].map((caption, index) => {
               const src = `${import.meta.env.BASE_URL}primera-experiencia/foto-${index + 1}.jpg`;
@@ -76,6 +65,18 @@ export function MediaModulesPending() {
               );
             })}
           </div>
+
+          <article className="mt-5 border border-[#3D4750] bg-[#161B20] p-6 sm:p-8">
+            <div className="flex items-center gap-3"><FileText className="h-6 w-6 text-[#8B191F]" /><h3 className="font-display text-2xl tracking-wide text-[#DFE4EA]">INFORME BREVE DEL MÓDULO</h3></div>
+            <div className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+              {moduleReport.map(([item, description]) => (
+                <div key={item} className="border border-[#3D4750] bg-[#20262D] p-4">
+                  <p className="font-mono text-xs font-bold uppercase tracking-wider text-[#DFE4EA]">{item}</p>
+                  <p className="mt-2 text-sm leading-relaxed text-[#BDC6CE]">{description}</p>
+                </div>
+              ))}
+            </div>
+          </article>
         </div>
       </section>
 
