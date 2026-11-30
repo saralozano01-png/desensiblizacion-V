@@ -92,7 +92,7 @@ export function Hero({ onScrollDown, onInitialWarningDismissed }: HeroProps) {
         )}
 
         {/* Academic Subject Kicker */}
-        <div className="text-xs sm:text-sm font-mono tracking-widest text-[#8B191F] uppercase font-bold mb-3">
+        <div className="font-mono tracking-widest text-[#ff858a] uppercase font-bold mb-3 text-base sm:text-lg">
           Investigación académica
         </div>
 

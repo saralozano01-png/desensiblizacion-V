@@ -92,7 +92,7 @@ export function ConceptualMapExplorer() {
 
       <div className="grid gap-4 md:grid-cols-2 mb-8">
         <article className="border border-[#3D4750] bg-[#1C2228] p-5">
-          <div className="flex items-center gap-2 text-xs font-mono font-bold tracking-widest text-[#8B191F] mb-3">
+          <div className="flex items-center gap-2 font-mono font-bold tracking-widest text-[#ff858a] mb-3 text-base sm:text-lg">
             <BookOpen className="w-4 h-4" /> PUNTO DE PARTIDA
           </div>
           <p className="font-sans text-sm leading-relaxed text-[#BDC6CE]">
@@ -100,7 +100,7 @@ export function ConceptualMapExplorer() {
           </p>
         </article>
         <article className="border border-[#3D4750] bg-[#1C2228] p-5">
-          <div className="flex items-center gap-2 text-xs font-mono font-bold tracking-widest text-[#8B191F] mb-3">
+          <div className="flex items-center gap-2 font-mono font-bold tracking-widest text-[#ff858a] mb-3 text-base sm:text-lg">
             <Target className="w-4 h-4" /> PROPÓSITO DEL BLOG
           </div>
           <p className="font-sans text-sm leading-relaxed text-[#BDC6CE]">

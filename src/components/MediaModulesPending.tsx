@@ -29,7 +29,7 @@ export function MediaModulesPending() {
         <div className="mx-auto max-w-6xl">
           <div className="mb-8 flex flex-wrap items-end justify-between gap-4">
             <div>
-              <p className="font-mono text-xs font-bold tracking-[0.16em] text-[#8B191F]">MÓDULO MULTIMEDIAL</p>
+              <p className="font-mono font-bold tracking-[0.16em] text-[#ff858a] text-base sm:text-lg">MÓDULO MULTIMEDIAL</p>
               <h2 className="mt-2 font-display text-4xl tracking-wide text-[#DFE4EA] sm:text-5xl">ARCHIVO DEL BLOG</h2>
             </div>
           </div>
@@ -57,7 +57,7 @@ export function MediaModulesPending() {
             <p>La experiencia contemplaba dos recorridos. En uno, las modificaciones respetaban la integridad física y la personalidad del personaje, aunque el usuario todavía podía intervenir y desviarse hacia decisiones más agresivas. En el otro, las mejoras implicaban mutilaciones, prótesis y transformaciones progresivas hasta convertirlo en una herramienta cíborg. Una vez iniciado este segundo recorrido, el usuario debía continuar hasta descubrir, mediante unos expedientes ocultos en un baúl, que el supuesto robot era realmente una persona sometida a experimentación. No existía la posibilidad de revertir las modificaciones: solo podía continuar o abandonar la experiencia. Esta condición simbolizaba la irreversibilidad del daño y cómo una decisión puede tener consecuencias que no desaparecen simplemente por cambiar de opinión.</p>
             <p>La propuesta buscaba cuestionar el morbo, la curiosidad por lo extremo y la deshumanización presentes en el consumo de contenidos digitales, permitiendo identificar comportamientos y reflexionar sobre la propia participación en estas dinámicas. Durante la actividad, los participantes mostraron interés por la historia, la construcción del personaje y sus transformaciones ilustradas y animadas. Sin embargo, algunos necesitaron orientación inicial para comprender la dinámica, lo que evidenció la necesidad de hacer más intuitivas las instrucciones sin anticipar los descubrimientos de la narrativa.</p>
           </div>
-          <div className="mt-8 grid items-start gap-5 sm:grid-cols-2">
+          <div className="mx-auto mt-8 grid max-w-3xl items-start gap-5 sm:grid-cols-2">
             {[
               ['foto-1.jpg', 'Participantes frente a EX-07'],
               ['foto-2.jpg', 'Interacción con el panel del ISA'],
@@ -95,7 +95,7 @@ export function MediaModulesPending() {
         <div className="mx-auto max-w-6xl">
           <div className="mb-8 flex flex-wrap items-end justify-between gap-4">
             <div>
-              <p className="font-mono text-xs font-bold tracking-[0.16em] text-[#8B191F]">APARTADO INDIVIDUAL</p>
+              <p className="font-mono font-bold tracking-[0.16em] text-[#ff858a] text-base sm:text-lg">APARTADO INDIVIDUAL</p>
               <h2 className="mt-2 font-display text-4xl tracking-wide text-[#DFE4EA] sm:text-5xl">PODCAST</h2>
               <p className="mt-3 max-w-2xl text-base leading-relaxed text-[#BDC6CE]">Entrevista con Esteban Morales sobre violencia y cultura digital.</p>
             </div>
