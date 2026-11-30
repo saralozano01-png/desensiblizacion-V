@@ -29,7 +29,7 @@ export function Navbar({
   const navLinks = [
     { id: 'inicio', label: 'INICIO' },
     { id: 'introduccion', label: 'INTRODUCCIÓN' },
-    { id: 'desarrollo', label: 'DESARROLLO' },
+    { id: 'desarrollo', label: 'MARCO TEÓRICO' },
     { id: 'feed', label: 'FEED' },
     { id: 'referentes-artisticos', label: 'REFERENTES ARTÍSTICOS' },
     { id: 'referentes-teoricos', label: 'REFERENTES TEÓRICOS' },
