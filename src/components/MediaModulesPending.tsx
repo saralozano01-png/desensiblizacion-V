@@ -96,7 +96,7 @@ export function MediaModulesPending() {
           <div className="mb-8 flex flex-wrap items-end justify-between gap-4">
             <div>
               <p className="text-white font-['Bebas_Neue'] text-2xl tracking-wide sm:text-3xl">APARTADO INDIVIDUAL</p>
-              <h2 className="mt-2 font-display text-4xl tracking-wide text-[#DFE4EA] sm:text-5xl">PODCAST</h2>
+              <h2 className="mt-2 font-display text-4xl tracking-wide text-[#DFE4EA] sm:text-5xl">Empatía en erosión</h2>
               <p className="mt-3 max-w-2xl text-base leading-relaxed text-[#BDC6CE]">Entrevista con Esteban Morales sobre violencia y cultura digital.</p>
             </div>
             <PendingBadge />

@@ -34,7 +34,8 @@ export function Navbar({
     { id: 'referentes-artisticos', label: 'REFERENTES ARTÍSTICOS' },
     { id: 'referentes-teoricos', label: 'REFERENTES TEÓRICOS' },
     { id: 'bibliografia', label: 'FUENTES' },
-    { id: 'reflexion', label: 'CIERRE' }
+    { id: 'reflexion', label: 'CIERRE' },
+    { id: 'experiencia-interactiva', label: '▶ EXPERIENCIA INTERACTIVA' }
   ];
 
   const toggleAudio = () => {

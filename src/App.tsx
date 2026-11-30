@@ -193,7 +193,7 @@ export default function App() {
           onResetExperience={handleResetExperience}
         />
         <ProjectPoster />
-        <div className="flex flex-col items-center gap-3 border-t border-[#3D4750] px-4 py-12 text-center">
+        <div id="experiencia-interactiva" className="scroll-mt-24 flex flex-col items-center gap-3 border-t border-[#3D4750] px-4 py-12 text-center">
           <button
             type="button"
             onClick={() => setExperienceOpen(true)}
