@@ -35,13 +35,13 @@ export function MediaModulesPending() {
             </div>
           </div>
 
-          <div className="grid items-start gap-5 md:grid-cols-[3fr_2fr]">
-            <figure className="border border-[#3D4750] bg-[#161B20] p-3">
-              <img src={`${import.meta.env.BASE_URL}logo-del-proyecto.png`} alt="Logo del proyecto: un ojo enmarcado por una mira roja" width={1000} height={1000} loading="lazy" className="mx-auto block h-auto w-full max-w-[28rem] bg-white object-contain" />
+          <div className="grid items-start gap-5 md:grid-cols-2">
+            <figure className="p-3">
+              <img src={`${import.meta.env.BASE_URL}logo-del-proyecto.png`} alt="Logo del proyecto: un ojo enmarcado por una mira roja" width={1000} height={1000} loading="lazy" className="mx-auto block h-auto w-full max-w-[28rem] object-contain" />
               <figcaption className="mt-3 text-center text-sm text-[#BDC6CE]">Logo del proyecto</figcaption>
             </figure>
-            <figure className="border border-[#3D4750] bg-[#161B20] p-6">
-              <img src="/experiencia-interactiva/images/modulo/neutral_inicio.png" alt="Ilustración inicial de EX-07" loading="lazy" className="mx-auto h-40 max-w-full object-contain" />
+            <figure className="p-3">
+              <img src="/experiencia-interactiva/images/modulo/neutral_inicio.png" alt="Ilustración inicial de EX-07" loading="lazy" className="mx-auto block aspect-square w-full max-w-[28rem] object-contain" />
               <figcaption className="mt-3 text-center text-sm text-[#BDC6CE]">Diseño inicial de EX-07</figcaption>
             </figure>
           </div>
