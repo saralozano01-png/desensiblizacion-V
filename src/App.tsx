@@ -12,7 +12,7 @@ import { FinalReflection } from './components/FinalReflection';
 import { InitialWarningModal } from './components/InitialWarningModal';
 import { ExitScreen } from './components/ExitScreen';
 import { VisualNovelExperience } from './components/VisualNovelExperience';
-import { MediaModulesPending, ProjectPoster } from './components/MediaModulesPending';
+import { MediaModulesPending } from './components/MediaModulesPending';
 import { useHabituationTracker } from './hooks/useHabituationTracker';
 
 export default function App() {
@@ -192,7 +192,6 @@ export default function App() {
           slowPauseSeconds={habituationStats.slowPauseSeconds}
           onResetExperience={handleResetExperience}
         />
-        <ProjectPoster />
         <div id="experiencia-interactiva" className="relative z-[35] scroll-mt-24 flex flex-col items-center gap-3 border-t border-[#3D4750] bg-[#161B20] px-4 py-12 text-center">
           <button
             type="button"

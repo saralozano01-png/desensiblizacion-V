@@ -1,20 +1,4 @@
-import { FileText, Headphones, Link2, Mic } from 'lucide-react';
-
-const moduleReport = [
-  ['Imágenes', 'Los dibujos de EX-07 muestran cómo cambia su apariencia con las decisiones del operador.'],
-  ['Contenido', 'La ficción del ISA convierte las intervenciones sobre EX-07 en opciones de un sistema institucional.'],
-  ['Proceso', 'La activación, la selección de mejoras y el expediente se ordenaron para que la información aparezca en distintos momentos del recorrido.'],
-  ['Reflexión', 'Cuando cambiar a una persona parece tan sencillo como pulsar un botón, ¿qué queda fuera de nuestra atención?'],
-];
-
-export function ProjectPoster() {
-  return (
-    <section aria-labelledby="poster-heading" className="border-t border-[#3D4750] px-4 py-12 text-center">
-      <h2 id="poster-heading" className="font-display text-4xl text-[#DFE4EA]">PÓSTER DEL MÓDULO</h2>
-      <p className="mt-2 text-[#BDC6CE]">Espacio reservado para el póster definitivo de la experiencia.</p>
-    </section>
-  );
-}
+import { Headphones, Link2, Mic } from 'lucide-react';
 
 export function MediaModulesPending() {
   return (
@@ -32,10 +16,9 @@ export function MediaModulesPending() {
               <img src={`${import.meta.env.BASE_URL}logo-del-proyecto.png`} alt="Logo del proyecto: un ojo enmarcado por una mira roja" width={1000} height={1000} loading="lazy" className="mx-auto block h-auto w-full max-w-[28rem] object-contain" />
               <figcaption className="mt-3 text-center text-sm text-[#BDC6CE]">Logo del proyecto</figcaption>
             </figure>
-            <figure className="p-3">
-              <img src="/experiencia-interactiva/images/modulo/neutral_inicio.png" alt="Ilustración inicial de EX-07" loading="lazy" className="mx-auto block aspect-square w-full max-w-[28rem] object-contain" />
-              <figcaption className="mt-3 text-center text-sm text-[#BDC6CE]">Diseño inicial de EX-07</figcaption>
-            </figure>
+            <section aria-labelledby="poster-heading" className="mx-auto grid aspect-square w-full max-w-[28rem] place-items-center border border-dashed border-[#3D4750] p-4 text-center">
+              <h3 id="poster-heading" className="font-display text-3xl text-[#DFE4EA]">PÓSTER DEL MÓDULO</h3>
+            </section>
           </div>
 
         </div>
@@ -70,23 +53,16 @@ export function MediaModulesPending() {
             })}
           </div>
 
-          <article className="mt-5 border border-[#3D4750] bg-[#161B20] p-6 sm:p-8">
-            <div className="flex items-center gap-3"><FileText className="h-6 w-6 text-[#8B191F]" /><h3 className="font-display text-2xl tracking-wide text-[#DFE4EA]">INFORME BREVE DEL MÓDULO</h3></div>
-            <div className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-              {moduleReport.map(([item, description]) => (
-                <div key={item} className="border border-[#3D4750] bg-[#20262D] p-4">
-                  <p className="font-mono text-xs font-bold uppercase tracking-wider text-[#DFE4EA]">{item}</p>
-                  <p className="mt-2 text-sm leading-relaxed text-[#BDC6CE]">{description}</p>
-                </div>
-              ))}
-            </div>
-          </article>
         </div>
       </section>
 
       <section aria-labelledby="segunda-experiencia" className="border-t border-[#3D4750] bg-[#161B20] px-4 py-16 sm:px-6">
         <div className="mx-auto max-w-4xl">
-          <h3 id="segunda-experiencia" className="font-display text-2xl text-[#BDC6CE] sm:text-3xl">Segunda experiencia interactiva</h3>
+          <h3 id="segunda-experiencia" className="font-display text-2xl text-[#BDC6CE] sm:text-3xl">Módulo objetual e interactivo: Lo que te horroriza, te entretiene</h3>
+          <div lang="es" className="mt-5 space-y-4 hyphens-auto text-justify text-base leading-relaxed text-[#BDC6CE] sm:text-lg">
+            <p>El módulo consistió en un televisor antiguo sintonizado en estática, sobre cuya pantalla se disponía un ojo y la frase «Lo que te horroriza, te entretiene». Desde el interior del aparato parecía desprenderse un velo blanco que descendía y se extendía sobre el suelo, adquiriendo progresivamente una apariencia sangrienta. La composición buscaba cuestionar el papel de los medios de comunicación en la construcción de nuestra sensibilidad frente a la violencia. La estática representaba la sobresaturación informativa y el flujo constante de imágenes que dificulta distinguir, procesar y dimensionar aquello que consumimos. El ojo aludía a la vigilancia permanente y a la posición del espectador, mientras que el velo funcionaba como una membrana entre la pantalla y la realidad: un filtro que oculta, censura y transforma la violencia, pero que termina contaminándose de ella y desbordándose hacia el espacio cotidiano. De esta manera, la pieza planteaba cómo aquello que inicialmente nos horroriza puede convertirse en entretenimiento y consumo habitual.</p>
+            <p>La actividad invitaba a los participantes a escribir pensamientos, ideas o experiencias relacionadas con la vigilancia en redes sociales y adherirlos sobre el velo, haciendo que este se convirtiera progresivamente en un espacio de expresión colectiva. La acumulación de intervenciones propició conversaciones sobre la exposición de la intimidad, la manipulación mediática, experiencias y pensamientos en torno al tema y su repercusión en la sociedad. Así, el montaje no solo buscaba representar estas problemáticas, sino también involucrar al espectador en una reflexión compartida sobre su propia relación con los medios y los contenidos que consume.</p>
+          </div>
           <div className="mx-auto mt-8 grid max-w-3xl items-start gap-5 sm:grid-cols-2">
             {[
               'Detalle de la tela y las notas',
@@ -97,10 +73,11 @@ export function MediaModulesPending() {
               'Notas de los participantes',
             ].map((caption, index) => {
               const src = `${import.meta.env.BASE_URL}segunda-experiencia/foto-${index + 1}.png`;
+              const isNotesPhoto = index === 5;
               return (
                 <figure key={src} className="overflow-hidden border border-[#3D4750] bg-[#1C2228]">
                   <a href={src} target="_blank" rel="noopener noreferrer">
-                    <img src={src} alt={caption} loading="lazy" className="aspect-[4/3] w-full object-contain" />
+                    <img src={src} alt={caption} loading="lazy" className={isNotesPhoto ? 'block h-auto w-full' : 'aspect-[4/3] w-full object-contain'} />
                   </a>
                   <figcaption className="px-4 py-3 text-sm text-[#BDC6CE]">{caption}</figcaption>
                 </figure>
