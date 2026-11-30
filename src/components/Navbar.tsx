@@ -74,7 +74,7 @@ export function Navbar({
           >
             <div className="w-2.5 h-2.5 bg-[#8B191F] animate-warning-fast" />
             <span className="font-['Bebas_Neue'] text-xl md:text-2xl tracking-wider text-[#DFE4EA] group-hover:text-[#8B191F] transition-colors">
-              ¿TODAVÍA TE SENSIBILIZA?
+              Algoritmo de la indiferencia
             </span>
           </button>
         </div>

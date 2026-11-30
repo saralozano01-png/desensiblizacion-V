@@ -47,16 +47,19 @@ export default function App() {
 
       // Check current section
       const sections = ['inicio', 'introduccion', 'desarrollo', 'multimedia', 'podcast', 'feed', 'referentes-artisticos', 'referentes-teoricos', 'bibliografia', 'reflexion'];
+      let visibleSection: string | undefined;
+      let latestTop = -Infinity;
       for (const sectionId of sections) {
         const el = document.getElementById(sectionId);
         if (el) {
           const rect = el.getBoundingClientRect();
-          if (rect.top <= window.innerHeight * 0.4 && rect.bottom >= window.innerHeight * 0.15) {
-            setActiveSection(sectionId);
-            break;
+          if (rect.top <= window.innerHeight * 0.4 && rect.bottom >= window.innerHeight * 0.15 && rect.top >= latestTop) {
+            visibleSection = sectionId;
+            latestTop = rect.top;
           }
         }
       }
+      if (visibleSection) setActiveSection(visibleSection);
     };
 
     window.addEventListener('scroll', handleScroll, { passive: true });
