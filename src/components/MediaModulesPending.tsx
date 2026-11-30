@@ -51,15 +51,21 @@ export function MediaModulesPending() {
       <section aria-labelledby="primera-experiencia" className="border-y border-[#3D4750] bg-[#161B20] px-4 py-16 sm:px-6">
         <div className="mx-auto max-w-4xl">
           <h2 id="primera-experiencia" className="font-display text-4xl text-[#DFE4EA]">Informes del módulo multimedial</h2>
-          <h3 className="mt-3 font-display text-2xl text-[#BDC6CE] sm:text-3xl">Módulo multimedial: La fábrica de "robots"</h3>
+          <h3 className="mt-3 font-display text-2xl text-[#BDC6CE] sm:text-3xl">Fábrica abandonada de robots</h3>
           <div lang="es" className="mt-5 space-y-4 hyphens-auto text-justify text-base leading-relaxed text-[#BDC6CE] sm:text-lg">
             <p>El módulo multimedial consistió en la construcción de un espacio de oficina mediante una pared falsa de cartón piedra, un escritorio y un monitor, desde el cual los participantes podían interactuar con una novela gráfica visual ambientada en una fábrica de robots abandonada. La dinámica proponía construir un robot mediante la selección de diferentes mejoras, sin clasificar las opciones como buenas o malas. Esta ausencia de una orientación moral explícita buscaba garantizar la libertad de elección, evitando condicionar las decisiones de los participantes y permitiendo observar sus inclinaciones e intereses sin la presión de ofrecer una respuesta socialmente aceptada.</p>
             <p>La experiencia contemplaba dos recorridos. En uno, las modificaciones respetaban la integridad física y la personalidad del personaje, aunque el usuario todavía podía intervenir y desviarse hacia decisiones más agresivas. En el otro, las mejoras implicaban mutilaciones, prótesis y transformaciones progresivas hasta convertirlo en una herramienta cíborg. Una vez iniciado este segundo recorrido, el usuario debía continuar hasta descubrir, mediante unos expedientes ocultos en un baúl, que el supuesto robot era realmente una persona sometida a experimentación. No existía la posibilidad de revertir las modificaciones: solo podía continuar o abandonar la experiencia. Esta condición simbolizaba la irreversibilidad del daño y cómo una decisión puede tener consecuencias que no desaparecen simplemente por cambiar de opinión.</p>
             <p>La propuesta buscaba cuestionar el morbo, la curiosidad por lo extremo y la deshumanización presentes en el consumo de contenidos digitales, permitiendo identificar comportamientos y reflexionar sobre la propia participación en estas dinámicas. Durante la actividad, los participantes mostraron interés por la historia, la construcción del personaje y sus transformaciones ilustradas y animadas. Sin embargo, algunos necesitaron orientación inicial para comprender la dinámica, lo que evidenció la necesidad de hacer más intuitivas las instrucciones sin anticipar los descubrimientos de la narrativa.</p>
           </div>
           <div className="mt-8 grid items-start gap-5 sm:grid-cols-2">
-            {['Participantes frente a EX-07', 'Interacción con el panel del ISA', 'Vista del montaje', 'Recorrido por el blog en la instalación', 'Foto grupal al completar la experiencia'].map((caption, index) => {
-              const src = `${import.meta.env.BASE_URL}primera-experiencia/foto-${index + 1}.jpg`;
+            {[
+              ['foto-1.jpg', 'Participantes frente a EX-07'],
+              ['foto-2.jpg', 'Interacción con el panel del ISA'],
+              ['foto-3.jpg', 'Vista del montaje'],
+              ['participantes-instalacion.png', 'Participantes frente al monitor de la instalación'],
+              ['foto-5.jpg', 'Foto grupal al completar la experiencia'],
+            ].map(([filename, caption]) => {
+              const src = `${import.meta.env.BASE_URL}primera-experiencia/${filename}`;
               return (
                 <figure key={src} className="overflow-hidden border border-[#3D4750] bg-[#1C2228] sm:last:col-span-2 sm:last:w-[calc((100%-1.25rem)/2)] sm:last:justify-self-center">
                   <a href={src} target="_blank" rel="noopener noreferrer">
