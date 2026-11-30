@@ -89,7 +89,9 @@ export function Navbar({
                 key={link.id}
                 onClick={() => handleNavClick(link.id)}
                 className={`relative py-1 transition-colors cursor-pointer whitespace-nowrap flex items-center gap-1.5 ${
-                  isActive
+                  link.id === 'experiencia-interactiva'
+                    ? 'rounded border border-[#cf5d65] bg-[#8B191F] px-2.5 font-bold text-white hover:bg-[#AA252E]'
+                    : isActive
                     ? 'text-[#DFE4EA] font-bold'
                     : 'text-[#7D878F] hover:text-[#DFE4EA]'
                 }`}
@@ -211,7 +213,9 @@ export function Navbar({
               key={link.id}
               onClick={() => handleNavClick(link.id)}
               className={`w-full text-left py-2 px-3 text-sm font-mono flex items-center justify-between transition-colors ${
-                activeSection === link.id
+                link.id === 'experiencia-interactiva'
+                  ? 'rounded border border-[#cf5d65] bg-[#8B191F] font-bold text-white hover:bg-[#AA252E]'
+                  : activeSection === link.id
                   ? 'bg-[#222830] text-[#DFE4EA] border-l-2 border-[#8B191F]'
                   : 'text-[#7D878F] hover:bg-[#20262D] hover:text-[#DFE4EA]'
               }`}
