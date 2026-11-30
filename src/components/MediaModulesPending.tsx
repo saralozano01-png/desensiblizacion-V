@@ -29,8 +29,7 @@ export function MediaModulesPending() {
         <div className="mx-auto max-w-6xl">
           <div className="mb-8 flex flex-wrap items-end justify-between gap-4">
             <div>
-              <p className="text-white font-['Bebas_Neue'] text-2xl tracking-wide sm:text-3xl">MÓDULO MULTIMEDIAL</p>
-              <h2 className="mt-2 font-display text-4xl tracking-wide text-[#DFE4EA] sm:text-5xl">ARCHIVO DEL BLOG</h2>
+              <h2 className="font-display text-4xl tracking-wide text-[#DFE4EA] sm:text-5xl">ARCHIVO DEL BLOG</h2>
             </div>
           </div>
 
