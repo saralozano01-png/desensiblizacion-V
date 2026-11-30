@@ -259,3 +259,9 @@ main :is(#multimedia, #podcast) h3 {
   font-size: clamp(1.75rem, 2.6vw, 2.5rem);
   line-height: 1.1;
 }
+
+#referentes-teoricos h3 {
+  font-size: clamp(2rem, 4.5vw, 3.5rem);
+  line-height: 1.1;
+  overflow-wrap: anywhere;
+}

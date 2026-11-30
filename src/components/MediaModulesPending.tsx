@@ -60,6 +60,25 @@ export function MediaModulesPending() {
         </div>
       </section>
 
+      <section aria-labelledby="primera-experiencia" className="border-y border-[#3D4750] bg-[#161B20] px-4 py-16 sm:px-6">
+        <div className="mx-auto max-w-6xl">
+          <h2 id="primera-experiencia" className="font-display text-4xl text-[#DFE4EA]">Primera experiencia multimedial</h2>
+          <div className="mt-8 grid items-start gap-5 sm:grid-cols-2">
+            {['Participantes frente a EX-07', 'Interacción con el panel del ISA', 'Vista del montaje', 'Recorrido por el blog en la instalación', 'Foto grupal al completar la experiencia'].map((caption, index) => {
+              const src = `${import.meta.env.BASE_URL}primera-experiencia/foto-${index + 1}.jpg`;
+              return (
+                <figure key={src} className="overflow-hidden border border-[#3D4750] bg-[#1C2228]">
+                  <a href={src} target="_blank" rel="noopener noreferrer">
+                    <img src={src} alt={caption} loading="lazy" className="aspect-[4/3] w-full object-contain" />
+                  </a>
+                  <figcaption className="px-4 py-3 text-sm text-[#BDC6CE]">{caption}</figcaption>
+                </figure>
+              );
+            })}
+          </div>
+        </div>
+      </section>
+
       <section id="podcast" className="bg-[#161B20] px-4 py-16 sm:px-6">
         <div className="mx-auto max-w-6xl">
           <div className="mb-8 flex flex-wrap items-end justify-between gap-4">
@@ -83,8 +102,9 @@ export function MediaModulesPending() {
                 <p className="mt-4 text-sm leading-relaxed text-[#BDC6CE]">Profesor e investigador en medios y culturas digitales en la Universidad de Groningen. Estudia cómo las plataformas digitales influyen en la circulación y la experiencia de la violencia.</p>
                 <ul className="mt-4 space-y-2 text-sm text-sky-300">
                   <li><a href="https://esteban-morales.com/" className="inline-flex items-center gap-2 underline underline-offset-4"><Link2 className="h-4 w-4" /> Sitio profesional</a></li>
-                  <li><a href="https://journals.sagepub.com/doi/full/10.1177/14614448261420823" className="underline underline-offset-4">Estudio sobre violencia en plataformas digitales</a></li>
-                  <li><a href="https://rcientificas.uninorte.edu.co/index.php/investigacion/article/view/15328" className="underline underline-offset-4">Revisión sobre violencia en redes sociales en Colombia</a></li>
+                  <li><a href="https://journals.sagepub.com/doi/10.1177/20563051231196882" className="underline underline-offset-4">Ecologies of Violence on Social Media (2023)</a></li>
+                  <li><a href="https://journals.sagepub.com/doi/full/10.1177/14614448241236756" className="underline underline-offset-4">Social Media and the Mediation of Everyday Violence: A Study of Colombian Young Adults’ Experiences</a></li>
+                  <li><a href="https://journals.sagepub.com/doi/10.1177/14614448261420823" className="underline underline-offset-4">Context Matters: Understanding the Platformization of Violence (2026)</a></li>
                 </ul>
               </article>
 

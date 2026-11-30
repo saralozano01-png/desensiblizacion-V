@@ -118,7 +118,7 @@ export function Hero({ onScrollDown, onInitialWarningDismissed }: HeroProps) {
             PREGUNTA PROBLEMA CENTRAL:
           </div>
           <p className="font-['Bebas_Neue'] text-xl sm:text-2xl md:text-3xl text-[#DFE4EA] tracking-wide leading-snug">
-            ¿Cómo influyen la selección, la censura y la exposición repetida a imágenes de violencia en las plataformas digitales en lo que una comunidad considera digno de mirar, sentir y recordar?
+            ¿Cómo los mecanismos de selección, censura y circulación de imágenes de violencia influyen en aquello que una comunidad considera digno de mirar, sentir y recordar?
           </p>
         </div>
 
