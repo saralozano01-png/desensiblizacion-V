@@ -41,10 +41,8 @@ export function BlogSections({ onRedactionClick, onFeedInteraction }: BlogSectio
       {/* ============================================================== */}
       <article id="desensibilizacion" className="max-w-4xl mx-auto px-4 sm:px-6 scroll-mt-20">
         <div className="border-b border-[#3D4750] pb-4 mb-8">
-          <div className="flex items-center justify-between text-xs font-mono text-[#7D878F] mb-2">
-            <span className="text-[#ff858a] font-['Bebas_Neue'] text-xl tracking-wide sm:text-2xl">CAPÍTULO 01 // DEFINICIÓN & MECANISMO</span>
-            <span>LECTURA: 2 MIN</span>
-          </div>
+          <h2 className="font-['Bebas_Neue'] text-3xl leading-tight tracking-wide text-white sm:text-4xl">CAPÍTULO 01 // DEFINICIÓN & MECANISMO</h2>
+          <p className="mb-3 mt-1 font-mono text-xs text-[#A5ADB5]">LECTURA: 2 MIN</p>
           <p className="font-sans text-sm text-[#BDC6CE] mt-3 max-w-2xl leading-relaxed">
             La exposición repetida puede bajar la intensidad con la que respondemos al sufrimiento que vemos en pantalla.
           </p>
@@ -99,10 +97,8 @@ export function BlogSections({ onRedactionClick, onFeedInteraction }: BlogSectio
       {/* ============================================================== */}
       <article id="repeticion" className="max-w-4xl mx-auto px-4 sm:px-6 scroll-mt-20">
         <div className="border-b border-[#3D4750] pb-4 mb-8">
-          <div className="flex items-center justify-between text-xs font-mono text-[#7D878F] mb-2">
-            <span className="text-[#ff858a] font-['Bebas_Neue'] text-xl tracking-wide sm:text-2xl">CAPÍTULO 02 // HABITUACIÓN & RENDIMIENTO DECRECIENTE</span>
-            <span>LECTURA: 2 MIN</span>
-          </div>
+          <h2 className="font-['Bebas_Neue'] text-3xl leading-tight tracking-wide text-white sm:text-4xl">CAPÍTULO 02 // HABITUACIÓN & RENDIMIENTO DECRECIENTE</h2>
+          <p className="mb-3 mt-1 font-mono text-xs text-[#A5ADB5]">LECTURA: 2 MIN</p>
           <p className="font-sans text-sm text-[#BDC6CE] mt-3 max-w-2xl leading-relaxed">
             Repetir una imagen puede cambiar la forma en que la percibimos y disminuir su impacto inicial.
           </p>
@@ -146,10 +142,8 @@ export function BlogSections({ onRedactionClick, onFeedInteraction }: BlogSectio
       {/* ============================================================== */}
       <article id="violencia" className="max-w-4xl mx-auto px-4 sm:px-6 scroll-mt-20">
         <div className="border-b border-[#3D4750] pb-4 mb-8">
-          <div className="flex items-center justify-between text-xs font-mono text-[#7D878F] mb-2">
-            <span className="text-[#ff858a] font-['Bebas_Neue'] text-xl tracking-wide sm:text-2xl">CAPÍTULO 03 // MERCANTILIZACIÓN & ALGORITMO</span>
-            <span>LECTURA: 2 MIN</span>
-          </div>
+          <h2 className="font-['Bebas_Neue'] text-3xl leading-tight tracking-wide text-white sm:text-4xl">CAPÍTULO 03 // MERCANTILIZACIÓN & ALGORITMO</h2>
+          <p className="mb-3 mt-1 font-mono text-xs text-[#A5ADB5]">LECTURA: 2 MIN</p>
           <p className="font-sans text-sm text-[#BDC6CE] mt-3 max-w-2xl leading-relaxed">
             En las plataformas, una tragedia puede transformarse en una publicación diseñada para captar atención.
           </p>
@@ -196,10 +190,8 @@ export function BlogSections({ onRedactionClick, onFeedInteraction }: BlogSectio
       {/* ============================================================== */}
       <article id="mirar" className="max-w-4xl mx-auto px-4 sm:px-6 scroll-mt-20">
         <div className="border-b border-[#3D4750] pb-4 mb-8">
-          <div className="flex items-center justify-between text-xs font-mono text-[#7D878F] mb-2">
-            <span className="text-[#ff858a] font-['Bebas_Neue'] text-xl tracking-wide sm:text-2xl">CAPÍTULO 04 // ÉTICA DE LA MIRADA</span>
-            <span>LECTURA: 2 MIN</span>
-          </div>
+          <h2 className="font-['Bebas_Neue'] text-3xl leading-tight tracking-wide text-white sm:text-4xl">CAPÍTULO 04 // ÉTICA DE LA MIRADA</h2>
+          <p className="mb-3 mt-1 font-mono text-xs text-[#A5ADB5]">LECTURA: 2 MIN</p>
           <p className="font-sans text-sm text-[#BDC6CE] mt-3 max-w-2xl leading-relaxed">
             Mirar no siempre significa comprender: la responsabilidad aparece cuando reconocemos a quienes están detrás de una imagen.
           </p>
@@ -246,10 +238,8 @@ export function BlogSections({ onRedactionClick, onFeedInteraction }: BlogSectio
       {/* ============================================================== */}
       <section id="feed" className="max-w-4xl mx-auto px-4 sm:px-6 scroll-mt-20">
         <div className="border-b border-[#3D4750] pb-4 mb-8 text-center sm:text-left">
-          <div className="flex items-center justify-between text-xs font-mono text-[#7D878F] mb-2">
-            <span className="text-[#ff858a] font-['Bebas_Neue'] text-xl tracking-wide sm:text-2xl">CAPÍTULO 05 // EL DISPOSITIVO EN ACCIÓN</span>
-            <span>INTERACCIÓN CONTINUA</span>
-          </div>
+          <h2 className="font-['Bebas_Neue'] text-3xl leading-tight tracking-wide text-white sm:text-4xl">CAPÍTULO 05 // EL DISPOSITIVO EN ACCIÓN</h2>
+          <p className="mb-3 mt-1 font-mono text-xs text-[#A5ADB5]">INTERACCIÓN CONTINUA</p>
           <p className="font-sans text-sm text-[#BDC6CE] mt-3 max-w-2xl leading-relaxed">
             Lo que acabas de leer no es teoría abstracta: ocurre exactamente en este feed, en este momento. Desliza e interactúa. Observa qué coexiste con qué.
           </p>

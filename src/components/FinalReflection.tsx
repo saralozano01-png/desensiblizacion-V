@@ -84,7 +84,7 @@ export function FinalReflection({
       <div className="max-w-4xl mx-auto space-y-16 relative z-10 text-center">
         {/* Core Question 1 */}
         <div className="space-y-4">
-          <div className="inline-flex items-center gap-2 text-[#ff858a] uppercase border border-[#8B191F]/40 px-3 py-1 bg-[#421115]/40 font-['Bebas_Neue'] text-xl tracking-wide sm:text-2xl">
+          <div className="inline-flex items-center gap-2 text-white uppercase border border-[#8B191F]/40 px-3 py-1 bg-[#421115]/40 font-['Bebas_Neue'] text-2xl tracking-wide sm:text-3xl">
             <AlertTriangle className="w-3.5 h-3.5 animate-warning-fast" />
             <span>VEREDICTO DEL DISPOSITIVO</span>
           </div>

@@ -84,15 +84,11 @@ export function ConceptualMapExplorer() {
           </p>
         </div>
 
-        <div className="bg-[#1C2228] border border-[#3D4750] p-3 text-xs font-mono text-[#7D878F] shrink-0">
-          <span className="text-[#8B191F] font-bold block mb-0.5">PREGUNTA ORIENTADORA:</span>
-          <span className="text-[#DFE4EA] font-bold">¿Qué hace que un dolor nos afecte o nos resulte cotidiano?</span>
-        </div>
       </div>
 
       <div className="grid gap-4 md:grid-cols-2 mb-8">
         <article className="border border-[#3D4750] bg-[#1C2228] p-5">
-          <div className="flex items-center gap-2 text-[#ff858a] mb-3 font-['Bebas_Neue'] text-xl tracking-wide sm:text-2xl">
+          <div className="flex items-center gap-2 text-white mb-3 font-['Bebas_Neue'] text-2xl tracking-wide sm:text-3xl">
             <BookOpen className="w-4 h-4" /> PUNTO DE PARTIDA
           </div>
           <p className="font-sans text-sm leading-relaxed text-[#BDC6CE]">
@@ -100,7 +96,7 @@ export function ConceptualMapExplorer() {
           </p>
         </article>
         <article className="border border-[#3D4750] bg-[#1C2228] p-5">
-          <div className="flex items-center gap-2 text-[#ff858a] mb-3 font-['Bebas_Neue'] text-xl tracking-wide sm:text-2xl">
+          <div className="flex items-center gap-2 text-white mb-3 font-['Bebas_Neue'] text-2xl tracking-wide sm:text-3xl">
             <Target className="w-4 h-4" /> PROPÓSITO DEL BLOG
           </div>
           <p className="font-sans text-sm leading-relaxed text-[#BDC6CE]">
