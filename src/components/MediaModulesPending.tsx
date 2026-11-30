@@ -20,7 +20,7 @@ export function MediaModulesPending() {
               <a href={`${import.meta.env.BASE_URL}poster-del-blog.png`} target="_blank" rel="noopener noreferrer" className="block" aria-label="Abrir el póster en tamaño original">
                 <img src={`${import.meta.env.BASE_URL}poster-del-blog.png`} alt="Póster Sin respuesta: la violencia como espectáculo cotidiano" width={5184} height={7291} loading="lazy" className="block h-auto w-full" />
               </a>
-              <figcaption className="mt-3 text-center text-sm text-[#BDC6CE]">Póster del módulo</figcaption>
+              <figcaption className="mt-3 text-center text-sm text-[#BDC6CE]">Póster del proyecto</figcaption>
             </figure>
           </div>
 
