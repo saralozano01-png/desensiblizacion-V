@@ -251,7 +251,7 @@
 @media (min-width: 640px) { .xp-closing-media { height:14rem; margin:calc(-1 * clamp(1.5rem, 5vw, 4rem)) calc(-1 * clamp(1.5rem, 5vw, 4rem)) 2.5rem; } }
 
 main h2 {
-  font-size: clamp(2.75rem, 5vw, 4.5rem);
+  font-size: clamp(3rem, 5.5vw, 5rem);
   overflow-wrap: anywhere;
 }
 

@@ -93,13 +93,14 @@ export function Hero({ onScrollDown, onInitialWarningDismissed }: HeroProps) {
 
         {/* Academic Subject Kicker */}
         <div className="text-xs sm:text-sm font-mono tracking-widest text-[#8B191F] uppercase font-bold mb-3">
-          TEMA: LA CONSTRUCCIÓN SOCIAL DE LA SENSIBILIDAD FRENTE A LA VIOLENCIA
+          Investigación académica
         </div>
 
         {/* Main Striking Title */}
         <h1 className="text-5xl sm:text-7xl md:text-8xl lg:text-9xl font-['Bebas_Neue'] tracking-tight text-[#DFE4EA] leading-none mb-6 drop-shadow-[0_10px_20px_rgba(22,27,32,0.9)] animate-glitch">
-          ¿TODAVÍA TE SENSIBILIZA?
+          MIRAR LA VIOLENCIA
         </h1>
+        <p className="mx-auto mb-6 max-w-2xl text-lg text-[#BDC6CE] sm:text-2xl">Censura, sobreexposición y sensibilidad en las plataformas digitales</p>
 
         {/* Censor bar graphic below headline */}
         <div className="w-full max-w-xl mx-auto flex items-center justify-center gap-1 mb-6 opacity-90">
@@ -117,7 +118,7 @@ export function Hero({ onScrollDown, onInitialWarningDismissed }: HeroProps) {
             PREGUNTA PROBLEMA CENTRAL:
           </div>
           <p className="font-['Bebas_Neue'] text-xl sm:text-2xl md:text-3xl text-[#DFE4EA] tracking-wide leading-snug">
-            "¿CÓMO LOS MECANISMOS DE SELECCIÓN, CENSURA Y CIRCULACIÓN DE IMÁGENES DE VIOLENCIA INFLUYEN EN AQUELLO QUE UNA COMUNIDAD CONSIDERA DIGNO DE MIRAR, SENTIR Y RECORDAR?"
+            ¿Cómo influyen la selección, la censura y la exposición repetida a imágenes de violencia en las plataformas digitales en lo que una comunidad considera digno de mirar, sentir y recordar?
           </p>
         </div>
 

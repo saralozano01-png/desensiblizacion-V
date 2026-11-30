@@ -1,4 +1,20 @@
-import { FileText, Headphones, ImageIcon, Link2, Mic, PanelsTopLeft } from 'lucide-react';
+import { FileText, Headphones, Link2, Mic } from 'lucide-react';
+
+const moduleReport = [
+  ['Imágenes', 'Los dibujos de EX-07 muestran cómo cambia su apariencia con las decisiones del operador.'],
+  ['Contenido', 'La ficción del ISA convierte las intervenciones sobre EX-07 en opciones de un sistema institucional.'],
+  ['Proceso', 'La activación, la selección de mejoras y el expediente se ordenaron para que la información aparezca en distintos momentos del recorrido.'],
+  ['Reflexión', 'Cuando cambiar a una persona parece tan sencillo como pulsar un botón, ¿qué queda fuera de nuestra atención?'],
+];
+
+export function ProjectPoster() {
+  return (
+    <section aria-labelledby="poster-heading" className="border-t border-[#3D4750] px-4 py-12 text-center">
+      <h2 id="poster-heading" className="font-display text-4xl text-[#DFE4EA]">PÓSTER DEL MÓDULO</h2>
+      <p className="mt-2 text-[#BDC6CE]">Espacio reservado para el póster definitivo de la experiencia.</p>
+    </section>
+  );
+}
 
 const PendingBadge = () => (
   <span className="border border-[#8B191F]/70 bg-[#421115]/40 px-2 py-1 font-mono text-[10px] font-bold tracking-wider text-[#BDC6CE]">
@@ -15,31 +31,28 @@ export function MediaModulesPending() {
             <div>
               <p className="font-mono text-xs font-bold tracking-[0.16em] text-[#8B191F]">MÓDULO MULTIMEDIAL</p>
               <h2 className="mt-2 font-display text-4xl tracking-wide text-[#DFE4EA] sm:text-5xl">ARCHIVO DEL PROYECTO</h2>
-              <p className="mt-3 max-w-2xl text-base leading-relaxed text-[#BDC6CE]">Espacio preparado para los materiales de identidad, presentación e informe breve del proyecto.</p>
+              <p className="mt-3 max-w-2xl text-base leading-relaxed text-[#BDC6CE]">Material visual e informe breve de la experiencia interactiva EX-07.</p>
             </div>
-            <PendingBadge />
           </div>
 
           <div className="grid gap-5 md:grid-cols-2">
-            <article className="min-h-56 border border-dashed border-[#7D878F] bg-[#161B20] p-6">
-              <ImageIcon className="h-7 w-7 text-[#8B191F]" />
-              <h3 className="mt-6 font-display text-2xl tracking-wide text-[#DFE4EA]">LOGO DEL PROYECTO</h3>
-              <p className="mt-2 text-sm leading-relaxed text-[#BDC6CE]">Área reservada para el logo institucional o la identidad gráfica final.</p>
-            </article>
-            <article className="min-h-56 border border-dashed border-[#7D878F] bg-[#161B20] p-6">
-              <PanelsTopLeft className="h-7 w-7 text-[#8B191F]" />
-              <h3 className="mt-6 font-display text-2xl tracking-wide text-[#DFE4EA]">PÓSTER DEL MÓDULO</h3>
-              <p className="mt-2 text-sm leading-relaxed text-[#BDC6CE]">Área reservada para el póster definitivo de difusión de la experiencia.</p>
-            </article>
+            <figure className="border border-[#3D4750] bg-[#161B20] p-6">
+              <img src={`${import.meta.env.BASE_URL}logo-del-proyecto.png`} alt="Logo del proyecto: un ojo enmarcado por una mira roja" width={1000} height={1000} loading="lazy" className="mx-auto h-40 w-40 max-w-full object-contain" />
+              <figcaption className="mt-3 text-center text-sm text-[#BDC6CE]">Logo del proyecto</figcaption>
+            </figure>
+            <figure className="border border-[#3D4750] bg-[#161B20] p-6">
+              <img src="/experiencia-interactiva/images/modulo/neutral_inicio.png" alt="Ilustración inicial de EX-07" loading="lazy" className="mx-auto h-40 max-w-full object-contain" />
+              <figcaption className="mt-3 text-center text-sm text-[#BDC6CE]">Diseño inicial de EX-07</figcaption>
+            </figure>
           </div>
 
           <article className="mt-5 border border-[#3D4750] bg-[#161B20] p-6 sm:p-8">
             <div className="flex items-center gap-3"><FileText className="h-6 w-6 text-[#8B191F]" /><h3 className="font-display text-2xl tracking-wide text-[#DFE4EA]">INFORME BREVE DEL MÓDULO</h3></div>
             <div className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-              {['Imágenes', 'Contenido', 'Proceso', 'Desarrollo'].map((item) => (
+              {moduleReport.map(([item, description]) => (
                 <div key={item} className="border border-[#3D4750] bg-[#20262D] p-4">
                   <p className="font-mono text-xs font-bold uppercase tracking-wider text-[#DFE4EA]">{item}</p>
-                  <p className="mt-2 text-sm text-[#7D878F]">Pendiente de documentación.</p>
+                  <p className="mt-2 text-sm leading-relaxed text-[#BDC6CE]">{description}</p>
                 </div>
               ))}
             </div>
@@ -77,7 +90,15 @@ export function MediaModulesPending() {
 
               <article className="border border-[#3D4750] bg-[#1C2228] p-6">
                 <div className="flex items-center gap-3"><Headphones className="h-6 w-6 text-[#8B191F]" /><h3 className="font-display text-2xl tracking-wide text-[#DFE4EA]">REPRODUCTOR Y TRANSCRIPCIÓN</h3></div>
-                <div className="mt-5 border border-dashed border-[#7D878F] bg-[#161B20] p-5 text-center"><p className="font-mono text-xs tracking-wider text-[#BDC6CE]">AUDIO DEL EPISODIO PENDIENTE</p></div>
+                <audio
+                  aria-label="Entrevista con Esteban Morales"
+                  className="mt-5 w-full"
+                  controls
+                  preload="none"
+                  src={`${import.meta.env.BASE_URL}podcast/entrevista-esteban-morales.m4a`}
+                >
+                  Tu navegador no puede reproducir este audio.
+                </audio>
                 <div className="mt-3 max-h-40 overflow-auto border border-dashed border-[#41474F] p-4"><p className="font-mono text-[10px] tracking-wider text-[#7D878F]">TRANSCRIPCIÓN SINCRONIZADA</p><p className="mt-2 text-sm leading-relaxed text-[#BDC6CE]">Aquí aparecerá la transcripción literal y se resaltará el fragmento que suene en el audio.</p></div>
               </article>
             </div>

@@ -66,7 +66,7 @@ export const feedItemsData: FeedItem[] = [
     tag: 'ÚLTIMA HORA // TRANSMISIÓN INTERRUMPIDA',
     source: 'Archivo Forense Digital @registro_cero',
     timeAgo: 'hace 26 min',
-    headline: 'Hallazgo en predio baldío: ███████████████████████████',
+    headline: 'Hallazgo en un predio baldío: la identidad permanece reservada',
     bodyText: 'Peritos forenses retiran evidencias no divulgadas. Testigos afirman haber visto vehículos oficiales desde la madrugada. La zona permanece en silencio sepulcral.',
     censored: true,
     censoredLabel: '[IMAGEN RETIRADA // SENSIBILIDAD EXTREMA]',
