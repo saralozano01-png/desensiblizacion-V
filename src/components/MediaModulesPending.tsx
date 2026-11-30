@@ -49,10 +49,10 @@ export function MediaModulesPending() {
       </section>
 
       <section aria-labelledby="primera-experiencia" className="border-y border-[#3D4750] bg-[#161B20] px-4 py-16 sm:px-6">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-4xl">
           <h2 id="primera-experiencia" className="font-display text-4xl text-[#DFE4EA]">Informes del módulo multimedial</h2>
           <h3 className="mt-3 font-display text-2xl text-[#BDC6CE] sm:text-3xl">Módulo multimedial: La fábrica de "robots"</h3>
-          <div lang="es" className="mt-5 max-w-4xl space-y-4 hyphens-auto text-justify text-base leading-relaxed text-[#BDC6CE]">
+          <div lang="es" className="mt-5 space-y-4 hyphens-auto text-justify text-base leading-relaxed text-[#BDC6CE] sm:text-lg">
             <p>El módulo multimedial consistió en la construcción de un espacio de oficina mediante una pared falsa de cartón piedra, un escritorio y un monitor, desde el cual los participantes podían interactuar con una novela gráfica visual ambientada en una fábrica de robots abandonada. La dinámica proponía construir un robot mediante la selección de diferentes mejoras, sin clasificar las opciones como buenas o malas. Esta ausencia de una orientación moral explícita buscaba garantizar la libertad de elección, evitando condicionar las decisiones de los participantes y permitiendo observar sus inclinaciones e intereses sin la presión de ofrecer una respuesta socialmente aceptada.</p>
             <p>La experiencia contemplaba dos recorridos. En uno, las modificaciones respetaban la integridad física y la personalidad del personaje, aunque el usuario todavía podía intervenir y desviarse hacia decisiones más agresivas. En el otro, las mejoras implicaban mutilaciones, prótesis y transformaciones progresivas hasta convertirlo en una herramienta cíborg. Una vez iniciado este segundo recorrido, el usuario debía continuar hasta descubrir, mediante unos expedientes ocultos en un baúl, que el supuesto robot era realmente una persona sometida a experimentación. No existía la posibilidad de revertir las modificaciones: solo podía continuar o abandonar la experiencia. Esta condición simbolizaba la irreversibilidad del daño y cómo una decisión puede tener consecuencias que no desaparecen simplemente por cambiar de opinión.</p>
             <p>La propuesta buscaba cuestionar el morbo, la curiosidad por lo extremo y la deshumanización presentes en el consumo de contenidos digitales, permitiendo identificar comportamientos y reflexionar sobre la propia participación en estas dinámicas. Durante la actividad, los participantes mostraron interés por la historia, la construcción del personaje y sus transformaciones ilustradas y animadas. Sin embargo, algunos necesitaron orientación inicial para comprender la dinámica, lo que evidenció la necesidad de hacer más intuitivas las instrucciones sin anticipar los descubrimientos de la narrativa.</p>
@@ -61,7 +61,7 @@ export function MediaModulesPending() {
             {['Participantes frente a EX-07', 'Interacción con el panel del ISA', 'Vista del montaje', 'Recorrido por el blog en la instalación', 'Foto grupal al completar la experiencia'].map((caption, index) => {
               const src = `${import.meta.env.BASE_URL}primera-experiencia/foto-${index + 1}.jpg`;
               return (
-                <figure key={src} className="overflow-hidden border border-[#3D4750] bg-[#1C2228]">
+                <figure key={src} className="overflow-hidden border border-[#3D4750] bg-[#1C2228] sm:last:col-span-2 sm:last:w-[calc((100%-1.25rem)/2)] sm:last:justify-self-center">
                   <a href={src} target="_blank" rel="noopener noreferrer">
                     <img src={src} alt={caption} loading="lazy" className="aspect-[4/3] w-full object-contain" />
                   </a>
@@ -115,7 +115,7 @@ export function MediaModulesPending() {
               </article>
 
               <article className="border border-[#3D4750] bg-[#1C2228] p-6">
-                <div className="flex items-center gap-3"><Headphones className="h-6 w-6 text-[#8B191F]" /><h3 className="font-display text-2xl tracking-wide text-[#DFE4EA]">REPRODUCTOR Y TRANSCRIPCIÓN</h3></div>
+                <div className="flex items-center gap-3"><Headphones className="h-6 w-6 text-[#8B191F]" /><h3 className="font-display text-2xl tracking-wide text-[#DFE4EA]">ESCUCHAR EL EPISODIO</h3></div>
                 <audio
                   aria-label="Entrevista con Esteban Morales"
                   className="mt-5 w-full"
@@ -125,7 +125,6 @@ export function MediaModulesPending() {
                 >
                   Tu navegador no puede reproducir este audio.
                 </audio>
-                <div className="mt-3 max-h-40 overflow-auto border border-dashed border-[#41474F] p-4"><p className="font-mono text-[10px] tracking-wider text-[#7D878F]">TRANSCRIPCIÓN SINCRONIZADA</p><p className="mt-2 text-sm leading-relaxed text-[#BDC6CE]">Aquí aparecerá la transcripción literal y se resaltará el fragmento que suene en el audio.</p></div>
               </article>
             </div>
           </div>
